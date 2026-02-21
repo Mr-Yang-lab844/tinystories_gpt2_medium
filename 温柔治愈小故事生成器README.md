@@ -4,6 +4,16 @@ A lightweight GPT2-medium model fine-tuned on the TinyStories dataset, specializ
 
 基于GPT2-medium微调的轻量级模型，专注生成「温柔治愈、带生活化童趣」的英文短篇小故事，核心优势是**细腻的感官描写**和**稳定的温暖情绪基调**，区别于通用GPT2的“疯批跑题”特性，全程无暗黑/惊悚/无厘头元素。
 
+## ⚠️ 重要说明：模型文件获取方式
+
+由于代码托管平台对单个文件大小的限制，本仓库仅包含代码和配置文件。**完整的模型权重文件 (`model.safetensors`) 请通过网盘下载。**
+
+### 📥 网盘下载链接
+
+*   **文件内容**：完整的模型文件夹（包含所有配置文件、tokenizer、以及模型权重 `model.safetensors`，仅model.safetensors需要百度网盘下载其余可以直接下载）
+*   **下载链接**：https://pan.baidu.com/s/1XyzBPyFqsl5fFvWWSrR_Hg 
+*   **提取码**：`eew5`
+*   **有效期**：如果链接失效，请在 Issues 中留言，我会及时更新。
 ## 📚 模型基础信息
 
 |项目|详情|
