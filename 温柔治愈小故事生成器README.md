@@ -10,7 +10,6 @@ A lightweight GPT2-medium model fine-tuned on the TinyStories dataset, specializ
 
 ### 📥 网盘下载链接
 
-*   **文件内容**：完整的模型文件夹（包含所有配置文件、tokenizer、以及模型权重 `model.safetensors`，仅model.safetensors需要百度网盘下载其余可以直接下载）
 *   **下载链接**：https://pan.baidu.com/s/1XyzBPyFqsl5fFvWWSrR_Hg 
 *   **提取码**：`eew5`
 *   **有效期**：如果链接失效，请在 Issues 中留言，我会及时更新。
